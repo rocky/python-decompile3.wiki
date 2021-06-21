@@ -1,3 +1,20 @@
+<!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-refresh-toc -->
+**Table of Contents**
+
+- [Get latest sources:](#get-latest-sources)
+- [Change version in decompyle3/version.py:](#change-version-in-decompyle3versionpy)
+- [Update ChangeLog:](#update-changelog)
+- [Update NEWS.md from ChangeLog. Then:](#update-newsmd-from-changelog-then)
+- [Make sure pyenv is running and check newer versions](#make-sure-pyenv-is-running-and-check-newer-versions)
+- [Make packages and check](#make-packages-and-check)
+- [Check package on github](#check-package-on-github)
+- [Release on Github](#release-on-github)
+- [Pull tags:](#pull-tags)
+- [Upload to PyPI](#upload-to-pypi)
+- [Move dist files to uploaded](#move-dist-files-to-uploaded)
+- [Bump version to dev](#bump-version-to-dev)
+
+<!-- markdown-toc end -->
 # Get latest sources:
 
     git pull
@@ -13,7 +30,7 @@
 
     $ make ChangeLog
 
-#  Update NEWS.md from ChangeLog:
+#  Update NEWS.md from ChangeLog. Then:
 
     $ emacs NEWS.md
     $ make check
@@ -29,9 +46,18 @@
     $ . ./admin-tools/make-dist.sh
 	$ twine check dist/decompyle3-${__version__}*
 
+# Check package on github
+
+    $ pushd /tmp/gittest
+    $ pip install -e git://github.com/rocky/python-decompile3.git#egg=decompyle3
+    $ decompyle3 --version
+    $ decompyle3 src/decompyle3/__pycache__/__pkginfo__.cpython-38.pyc
+    $ pip uninstall decompyle3
+    $ popd
+
 # Release on Github
 
-Goto https://github.com/rocky/python-decompyle3/releases/new
+Goto https://github.com/rocky/python-decompile3/releases/new
 
 Now check the *tagged* release. (Checking the untagged release was previously done).
 
@@ -44,17 +70,15 @@ Todo: turn this into a script in `admin-tools`
     $ pip uninstall decompyle3
     $ popd
 
-Goto https://github.com/rocky/python-decompile3/releases/new
+# Pull tags:
+
+    $ git pull --tags
 
 # Upload to PyPI
 
     $ twine upload dist/decompyle3-${__version__}*
 
 Check on https://pypi.org/project/decompyle3/
-
-# Pull tags:
-
-    $ git pull --tags
 
 # Move dist files to uploaded
 
@@ -63,5 +87,3 @@ Check on https://pypi.org/project/decompyle3/
 # Bump version to dev
 
 In `decompyle3/version.py` bump number and add `.dev0`.
-
-
