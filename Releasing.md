@@ -1,19 +1,3 @@
-<!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-refresh-toc -->
-**Table of Contents**
-
-- [Get latest sources:](#get-latest-sources)
-- [Change version in decompyle3/version.py:](#change-version-in-decompyle3versionpy)
-- [Update ChangeLog:](#update-changelog)
-- [Update NEWS.md from ChangeLog:](#update-newsmd-from-changelog)
-- [Make sure pyenv is running and check newer versions](#make-sure-pyenv-is-running-and-check-newer-versions)
-- [Make packages and check](#make-packages-and-check)
-- [Release on Github](#release-on-github)
-- [Upload single package and look at Rst Formating](#upload-single-package-and-look-at-rst-formating)
-- [Upload rest of versions](#upload-rest-of-versions)
-- [Push/pull tags:](#pushpull-tags)
-- [Move dist files to uploaded](#move-dist-files-to-uploaded)
-
-<!-- markdown-toc end -->
 # Get latest sources:
 
     git pull
@@ -54,7 +38,7 @@ Now check the *tagged* release. (Checking the untagged release was previously do
 Todo: turn this into a script in `admin-tools`
 
     $ pushd /tmp/gittest
-    $ pip install -e git://github.com/rocky/python-decompyle3.git@$__version__#egg=decompyle3
+    $ pip install -e git://github.com/rocky/python-decompile3.git@$__version__#egg=decompyle3
     $ decompyle3 --version
     $ decompyle3 src/decompyle3/__pycache__/__pkginfo__.cpython-38.pyc
     $ pip uninstall decompyle3
