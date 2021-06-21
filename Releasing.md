@@ -82,6 +82,6 @@ Check on https://pypi.org/project/decompyle3/
 
 # Bump version to dev
 
-In `decompyle3/version.py bump number and add `.dev0`.
+In `decompyle3/version.py` bump number and add `.dev0`.
 
 
