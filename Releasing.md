@@ -60,13 +60,9 @@ Todo: turn this into a script in `admin-tools`
     $ pip uninstall decompyle3
     $ popd
 
-Goto https://github.com/rocky/python-decompyle3/releases/new
+Goto https://github.com/rocky/python-decompile3/releases/new
 
-# Upload single package and look at Rst Formating
-
-    $ twine upload dist/decompyle3-${__version__}*
-
-# Upload rest of versions
+# Upload to PyPI
 
     $ twine upload dist/decompyle3-${__version__}*
 
