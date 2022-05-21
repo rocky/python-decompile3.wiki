@@ -49,7 +49,7 @@
 # Check package on github
 
     $ pushd /tmp/gittest
-    $ pip install -e git://github.com/rocky/python-decompile3.git#egg=decompyle3
+    $ pip install -e git+https://github.com/rocky/python-decompile3#egg=decompyle3
     $ decompyle3 --version
     $ decompyle3 src/decompyle3/__pycache__/__pkginfo__.cpython-38.pyc
     $ pip uninstall decompyle3
@@ -64,7 +64,7 @@ Now check the *tagged* release. (Checking the untagged release was previously do
 Todo: turn this into a script in `admin-tools`
 
     $ pushd /tmp/gittest
-    $ pip install -e git://github.com/rocky/python-decompile3.git@$__version__#egg=decompyle3
+    $ pip install -e git+https://github.com/rocky/python-decompile3@$__version__#egg=decompyle3
     $ decompyle3 --version
     $ decompyle3 src/decompyle3/__pycache__/__pkginfo__.cpython-38.pyc
     $ pip uninstall decompyle3
