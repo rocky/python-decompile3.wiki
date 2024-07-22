@@ -49,9 +49,10 @@
 # Check package on github
 
     $ pushd /tmp/gittest
+	$ pyenv local 3.8.17
     $ pip install -e git+https://github.com/rocky/python-decompile3#egg=decompyle3
     $ decompyle3 --version
-    $ decompyle3 src/decompyle3/__pycache__/__pkginfo__.cpython-38.pyc
+    $ decompyle3 src/decompyle3/__pkginfo__.py
     $ pip uninstall decompyle3
     $ popd
 
@@ -76,7 +77,7 @@ Todo: turn this into a script in `admin-tools`
 
 # Upload to PyPI
 
-    $ twine upload dist/decompyle3-${__version__}*
+    $ twine upload dist/decompyle3-${__version__}*{whl,gz}
 
 Check on https://pypi.org/project/decompyle3/
 
