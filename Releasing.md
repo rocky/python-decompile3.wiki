@@ -76,7 +76,7 @@ Look at https://pypi.org/project/decompyle3/ and check over documentation.
 
 # Release on Github
 
-Goto https://github.com/rocky/python-decompyle3/releases/new
+Goto https://github.com/rocky/python-decompile3/releases/new
 
 Now check the *tagged* release. (Checking the untagged release was previously done).
 
